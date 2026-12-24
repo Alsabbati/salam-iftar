@@ -1,0 +1,8 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: iftar, POSTGRES_PASSWORD: iftar, POSTGRES_DB: iftar }
+    ports: ['127.0.0.1:5433:5432']
+    volumes: ['db:/var/lib/postgresql/data']
+    healthcheck: { test: ['CMD-SHELL', 'pg_isready -U iftar'], interval: 2s, retries: 20 }
+volumes: { db: {} }

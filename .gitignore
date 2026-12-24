@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+test-results
+playwright-report
+dist
+*.tsbuildinfo
+# رخصة خط ثمانية تمنع إعادة التوزيع: تُوضع الملفات محليًا فقط
+public/fonts/thmanyah/*
+!public/fonts/thmanyah/README.md
